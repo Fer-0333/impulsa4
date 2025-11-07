@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Impulsa — Agencia Creativa & Tech (Local)</title>
+  <!-- Enlaza el CSS externo -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header (logo + nav con ancors; todo en una sola sección principal abajo) -->
+  <header class="header">
+    <!-- logo.svg debe estar en la misma carpeta -->
+    <img src="logo.svg" alt="Impulsa logo" class="logo" />
+    <nav class="nav">
+      <a href="#landing" class="nav-link">Inicio</a>
+      <a href="#landing" class="nav-link">Servicios</a>
+      <a href="#landing" class="nav-link">Contacto</a>
+    </nav>
+  </header>
+
+  <!-- ÚNICA SECCIÓN: landing -->
+  <main id="landing" class="landing">
+    <!-- Hero / presentación -->
+    <div class="hero">
+      <div class="hero-left">
+        <h1>Impulsa</h1>
+        <p class="subtitle">Agencia local de creatividad y tecnología — estrategia, diseño y productos digitales.</p>
+        <p class="kicker">Diseños con propósito · Experiencias que venden</p>
+
+        <div class="cta-row">
+          <a href="#contact-form" class="btn primary">Solicita una consulta</a>
+          <a href="#portfolio" class="btn ghost">Ver casos</a>
+        </div>
+
+        <ul class="features">
+          <li>Branding & UX</li>
+          <li>Desarrollo web & Apps</li>
+          <li>Campañas creativas</li>
+        </ul>
+      </div>
+
+      <div class="hero-right" aria-hidden="true">
+        <!-- Ilustración SVG integrada (placeholder elegante) -->
+        <svg viewBox="0 0 360 300" class="hero-illu" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="g1" x1="0" x2="1">
+              <stop offset="0" stop-color="#ff7a59"/>
+              <stop offset="1" stop-color="#6f6fff"/>
+            </linearGradient>
+          </defs>
+          <rect width="360" height="300" rx="20" fill="#0b0d10"/>
+          <g transform="translate(30,30)">
+            <rect x="0" y="0" width="120" height="80" rx="12" fill="#0f1113" stroke="url(#g1)" stroke-width="2"/>
+            <circle cx="230" cy="80" r="50" fill="#0f1113" stroke="url(#g1)" stroke-width="3" opacity="0.95"/>
+            <path d="M10 110 C60 70, 160 70, 210 110" stroke="url(#g1)" stroke-width="3" fill="none" stroke-linecap="round"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+
+    <!-- PORTFOLIO / CASOS (simple grid, aún en la misma sección) -->
+    <section id="portfolio" class="panel">
+      <h2>Casos destacados</h2>
+      <div class="grid">
+        <article class="card" tabindex="0" aria-label="Caso A">
+          <div class="card-img" role="img" aria-hidden>
+            <!-- placeholder svg -->
+            <svg viewBox="0 0 200 120" xmlns="http://www.w3.org/2000/svg"><rect width="200" height="120" rx="10" fill="#0f1113"/><text x="12" y="68" fill="#fff" font-family="sans-serif" font-size="14">Proyecto A</text></svg>
+          </div>
+          <h3>Proyecto A — Rebranding</h3>
+          <p class="muted">Estrategia de marca + sitio web</p>
+        </article>
+
+        <article class="card" tabindex="0" aria-label="Caso B">
+          <div class="card-img" role="img" aria-hidden>
+            <svg viewBox="0 0 200 120" xmlns="http://www.w3.org/2000/svg"><rect width="200" height="120" rx="10" fill="#0f1113"/><text x="12" y="68" fill="#fff" font-family="sans-serif" font-size="14">Proyecto B</text></svg>
+          </div>
+          <h3>Proyecto B — App móvil</h3>
+          <p class="muted">Diseño UI y prototipo interactivo</p>
+        </article>
+
+        <article class="card" tabindex="0" aria-label="Caso C">
+          <div class="card-img" role="img" aria-hidden>
+            <svg viewBox="0 0 200 120" xmlns="http://www.w3.org/2000/svg"><rect width="200" height="120" rx="10" fill="#0f1113"/><text x="12" y="68" fill="#fff" font-family="sans-serif" font-size="14">Proyecto C</text></svg>
+          </div>
+          <h3>Proyecto C — Campaña digital</h3>
+          <p class="muted">Concepto creativo y ejecución</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACTO (form minimal / anchor target) -->
+    <section id="contact-form" class="panel contact-panel" aria-label="Formulario de contacto">
+      <h2>¿Listo para impulsar tu proyecto?</h2>
+      <p class="muted">Contáctanos para una consultoría inicial gratuita.</p>
+
+      <form id="contact" class="contact" novalidate>
+        <div class="row">
+          <input type="text" name="name" placeholder="Nombre" required aria-label="Nombre">
+          <input type="email" name="email" placeholder="Correo" required aria-label="Correo">
+        </div>
+        <textarea name="message" rows="4" placeholder="Cuéntanos tu proyecto" aria-label="Mensaje"></textarea>
+        <div class="form-actions">
+          <button type="submit" class="btn primary">Enviar</button>
+          <button type="button" id="phoneBtn" class="btn ghost">Llamar</button>
+        </div>
+      </form>
+      <p class="micro muted">Tel: +57 300 123 4567 · Instagram: @impulsa_local</p>
+    </section>
+
+    <!-- Footer (pequeño) -->
+    <footer class="mini-footer">
+      <p>© <span id="year"></span> Impulsa — Agencia Creativa & Tech (Local)</p>
+    </footer>
+  </main>
+
+  <!-- Enlaza script externo -->
+  <script src="script.js"></script>
+</body>
+</html>
